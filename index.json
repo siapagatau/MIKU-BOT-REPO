@@ -1,0 +1,12 @@
+{
+  "scripts": [
+    {
+      "id": "miku-bot",
+      "name": "MIKU-BOT",
+      "version": "1.0.1",
+      "author": "Cimon",
+      "description": "Bot WhatsApp Baileys (comeback). Pairing code, game, sticker, fake call, dll.",
+      "zip": "scripts/miku-bot.zip"
+    }
+  ]
+}
